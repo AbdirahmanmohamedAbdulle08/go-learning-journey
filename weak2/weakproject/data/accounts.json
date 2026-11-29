@@ -1,0 +1,17 @@
+[
+  {
+    "account_number": "abdirahman mohamed abdulle",
+    "owner": "manoow",
+    "balance": 1000
+  },
+  {
+    "account_number": "1234",
+    "owner": "a",
+    "balance": 12
+  },
+  {
+    "account_number": "1001",
+    "owner": "ahmed",
+    "balance": 600
+  }
+]
