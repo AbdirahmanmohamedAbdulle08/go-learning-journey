@@ -124,11 +124,11 @@ func main() {
 
 	for {
 		fmt.Println("\n=== STUDENT GRADE MANAGEMENT SYSTEM ===")
-		fmt.Println("1. Kudar Arday (Add Student)")
-		fmt.Println("2. Arag Ardayda (View Students)")
-		fmt.Println("3. Cusboonaysii Dhibcaha (Update Grades)")
-		fmt.Println("4. Tirtir Arday (Delete Student)")
-		fmt.Println("5. Ka bax (Exit)")
+		fmt.Println("1. Add Student")
+		fmt.Println("2. View Students")
+		fmt.Println("3. Update Grades")
+		fmt.Println("4. Delete Student")
+		fmt.Println("5. Exit")
 
 		choice := readInt("Dooro lambar (1-5): ")
 

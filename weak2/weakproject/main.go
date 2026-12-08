@@ -8,6 +8,7 @@ import (
 	"os"
 	"strconv"
 	"strings"
+	"unicode"
 )
 
 func findAccountIndex(accounts []account.Account, number string) int {
@@ -23,6 +24,18 @@ func readInput(reader *bufio.Reader, prompt string) string {
 	fmt.Print(prompt)
 	input, _ := reader.ReadString('\n')
 	return strings.TrimSpace(input)
+}
+
+func isOnlyNumbers(s string) bool {
+	if len(s) == 0 {
+		return false
+	}
+	for _, r := range s {
+		if !unicode.IsDigit(r) {
+			return false
+		}
+	}
+	return true
 }
 
 func main() {
@@ -50,6 +63,11 @@ func main() {
 		case "1":
 			fmt.Println("\n===== CREATE ACCOUNT =====")
 			number := readInput(reader, "Enter Account Number: ")
+			if !isOnlyNumbers(number) {
+				fmt.Println("Error: Account number must contain only numbers (e.g., 618991)!")
+				continue
+			}
+
 			if findAccountIndex(accounts, number) != -1 {
 				fmt.Println("Error: Account number already exists!")
 				continue
@@ -63,7 +81,12 @@ func main() {
 				continue
 			}
 
-			newAcc := account.NewAccount(number, owner, balance)
+			newAcc, err := account.NewAccount(number, owner, balance)
+			if err != nil {
+				fmt.Println("Error:", err)
+				continue
+			}
+
 			accounts = append(accounts, newAcc)
 
 			fmt.Println("\nAccount created successfully!")
