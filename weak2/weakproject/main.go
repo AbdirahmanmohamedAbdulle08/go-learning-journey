@@ -36,7 +36,6 @@ func main() {
 
 	for {
 		fmt.Println("\n===== BANK ACCOUNT SYSTEM =====")
-		fmt.Println("Go Programming — Week 2 Final Project")
 		fmt.Println("1. Create Account")
 		fmt.Println("2. View Account")
 		fmt.Println("3. Deposit Money")

@@ -53,7 +53,7 @@ func main() {
 			fmt.Println("Your result is:", number1, "*", number2, "=", result)
 		case "/":
 			if number2 == 0 {
-				fmt.Println("Error: Lama qaybin karo eber (0)!")
+				fmt.Println("Error: Cannot divide by zero")
 			} else {
 				result = number1 / number2
 				fmt.Println("Your result is:", number1, "/", number2, "=", result)
