@@ -1,0 +1,4 @@
+Channels communicate between goroutines.
+They send and receive data.
+Select handles multiple channel operations.
+Defer executes code at function exit.

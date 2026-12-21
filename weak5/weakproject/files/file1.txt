@@ -1,0 +1,4 @@
+Go is a programming language.
+Go was created at Google.
+Go is fast and simple.
+I am learning Go programming.

@@ -1,0 +1,4 @@
+Goroutines allow concurrent execution.
+They make parallel tasks possible.
+Go can run multiple goroutines.
+Concurrency is powerful in Go.
