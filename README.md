@@ -116,9 +116,9 @@ Progress
 
 - [✅️] Week 1 — Go fundamentals, assignments, and CLI Calculator completed
 - [✅️] Week 2 — Packages, pointers, structs, custom types, assignments, and Bank Account System completed
-- [ ] Week 3
-- [ ] Week 4
-- [ ] Week 5
+- [✅️] Week 3
+- [✅️] Week 4
+- [✅️] Week 5
 - [ ] Week 6
 - [ ] Week 7
 - [ ] Week 8
